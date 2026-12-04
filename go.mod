@@ -1,3 +1,3 @@
-module github.com/hanzoai/namespace
+module hanzo.ai/namespace
 
 go 1.26.5
